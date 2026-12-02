@@ -1,8 +1,8 @@
 class Cred1 < Formula
   desc "CRED-1 domain credibility checker - library and CLI"
   homepage "https://github.com/aloth/cred-1"
-  url "https://github.com/aloth/cred-1/archive/refs/tags/v2026-11-24.tar.gz"
-  sha256 "c42ef1435462467e5f3fcd40e6d46a9fa7511464c1899d1e113dd7b5c5734970"
+  url "https://github.com/aloth/cred-1/archive/refs/tags/v2026-12-02.tar.gz"
+  sha256 "a5a2540aecaf8285923ab6fe321f0102c122b066d9d7677bddbe598cfdd17ff9"
   license "MIT"
 
   depends_on "node"
