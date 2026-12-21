@@ -1,8 +1,8 @@
 class Olcli < Formula
   desc "Overleaf CLI with a git remote helper and MCP server"
   homepage "https://github.com/aloth/olcli"
-  url "https://registry.npmjs.org/@aloth/olcli/-/olcli-1.3.0.tgz"
-  sha256 "0d39304ba73d67f062f3b12064a26d3615ad999daf8a92c2a5ef9e357f86d733"
+  url "https://registry.npmjs.org/@aloth/olcli/-/olcli-1.4.0.tgz"
+  sha256 "9d0dc55144806a652d89537f2168a39b7453fd68ae00a52a57e4de60420c52da"
   license "MIT"
 
   depends_on "node"
